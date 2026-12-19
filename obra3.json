@@ -1,0 +1,13 @@
+{
+  "page": "obra3.jpg",
+  "size": [768, 1344],
+  "panels": [
+    {
+      "id": "obra3",
+      "rect": [0, 0, 768, 1344],
+      "video": "videos/obra3.mp4"
+    }
+  ],
+  "bubbles": [],
+  "version": "obra3-1"
+}
