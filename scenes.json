@@ -1,46 +1,22 @@
 {
- "scenes": [
-  {
-   "label": "Manga",
-   "m": "manga.json",
-   "mono": true,
-   "landscape": false
-  },
-  {
-   "label": "Torii",
-   "m": "torii_s2.json",
-   "mono": false,
-   "landscape": true
-  },
-  {
-   "label": "Candy Shop",
-   "m": "shop_s2.json",
-   "mono": false,
-   "landscape": true
-  },
-  {
-   "label": "Bus Stop",
-   "m": "busstop_s2.json",
-   "mono": false,
-   "landscape": true
-  },
-  {
-   "label": "Cat",
-   "m": "cat_s1.json",
-   "mono": false,
-   "landscape": true
-  },
-  {
-   "label": "Dish",
-   "m": "dish_s2.json",
-   "mono": false,
-   "landscape": true
-  },
-  {
-   "label": "Pixel Room",
-   "m": "pixel.json",
-   "mono": false,
-   "landscape": false
-  }
- ]
+  "scenes": [
+    {
+      "label": "Obra 1",
+      "m": "obra1.json",
+      "mono": false,
+      "landscape": false
+    },
+    {
+      "label": "Obra 2",
+      "m": "obra2.json",
+      "mono": false,
+      "landscape": true
+    },
+    {
+      "label": "Obra 3",
+      "m": "obra3.json",
+      "mono": false,
+      "landscape": false
+    }
+  ]
 }
