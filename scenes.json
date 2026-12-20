@@ -22,7 +22,7 @@
       "label": "Obra 4",
       "m": "obra4.json",
       "mono": false,
-      "landscape": false
+      "landscape": true
     }
   ]
 }
