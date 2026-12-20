@@ -3,8 +3,8 @@
   "size": [1920, 1080],
   "panels": [
     {
-      "id": "obra1",
-      "rect": [0, 0, 1080, 1920],
+      "id": "obra4",
+      "rect": [0, 0, 1920, 1080],
       "video": "videos/obra4.mp4"
     }
   ],
