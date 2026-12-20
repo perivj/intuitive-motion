@@ -17,6 +17,12 @@
       "m": "obra3.json",
       "mono": false,
       "landscape": false
+    },
+    {
+      "label": "Obra 4",
+      "m": "obra4.json",
+      "mono": false,
+      "landscape": false
     }
   ]
 }
